@@ -6,6 +6,7 @@ MSc student in Statistics and Data Science at the University of Florence, intere
 
 ## Projects
 - [PK-DDI-network-analysis](https://github.com/leonardomichi/PK-DDI-network-analysis): network analysis of pharmacokinetic drug-drug interactions (ERGM, SBM, latent space models) in R
+- [brca-cox-stata](https://github.com/leonardomichi/brca-cox-stata): survival analysis of a breast cancer cohort (Kaplan-Meier, log-rank test, Cox model) in Stata, with report in Italian
 - [TREE-BASED-CLASSIFICATION-METHODS](https://github.com/leonardomichi/TREE-BASED-CLASSIFICATION-METHODS): thesis on tree-based classification methods (random forest, bagging, boosting) in R
 - [Time-series-analysis-project](https://github.com/leonardomichi/Time-series-analysis-project): ARIMA and GARCH models for economic and financial time series in R
 - [Hockey-network-analysis](https://github.com/leonardomichi/Hockey-network-analysis): assist network of my hockey team, analysed in R
